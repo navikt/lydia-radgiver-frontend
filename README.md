@@ -1,5 +1,9 @@
 # lydia-radgiver-frontend
 
+> [!IMPORTANT]
+> **Koden er flyttet.** Videre utvikling skjer i Team Pias frontend-monorepo.
+> Se [Lydia rådgiver frontend i monorepoet](https://github.com/navikt/pia-frontend-monorepo/tree/main/apps/lydia-radgiver-frontend) for kode og oppdatert dokumentasjon.
+
 Frontend for IA rådgivere
 
 # Komme i gang
